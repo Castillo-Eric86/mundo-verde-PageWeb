@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<!-- Panel de gestión privado: el servidor exige sesión y la API exige token CSRF. -->
+<html lang="es" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Panel de gestión | Mundo Verde</title>
+    <meta name="theme-color" content="#12231b">
+    <link rel="icon" type="image/png" href="multimedia/favicon.png">
+    <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/manrope-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/admin.js" defer></script>
+</head>
+
+<body class="admin-body">
+    <a class="skip-link" href="#adminMain">Saltar al contenido principal</a>
+
+    <div class="admin-shell">
+        <aside class="admin-sidebar" id="adminSidebar" aria-label="Navegación del panel">
+            <div class="admin-brand">
+                <a class="brand" href="index.html" aria-label="Mundo Verde — Inicio">
+                    <img src="multimedia/logo-mundo-verde.webp" alt="" width="40" height="47" class="brand-logo">
+                    <span class="brand-text">
+                        <span class="brand-name">Mundo Verde</span>
+                        <span class="brand-tagline">Organización ambiental</span>
+                    </span>
+                </a>
+                <span class="admin-badge">Panel de gestión</span>
+            </div>
+
+            <nav class="admin-nav" aria-label="Secciones del panel">
+                <button type="button" class="admin-nav-btn is-active" data-view="resumen" aria-current="page">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-layout-dashboard"></use></svg>
+                    <span>Resumen</span>
+                </button>
+                <button type="button" class="admin-nav-btn" data-view="campanas">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-clipboard-list"></use></svg>
+                    <span>Campañas</span>
+                    <span class="nav-count" id="countCampaigns">0</span>
+                </button>
+                <button type="button" class="admin-nav-btn" data-view="solicitudes">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-inbox"></use></svg>
+                    <span>Solicitudes</span>
+                    <span class="nav-count nav-count-alert" id="countNew" hidden>0</span>
+                </button>
+                <button type="button" class="admin-nav-btn" data-view="cuenta">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-settings"></use></svg>
+                    <span>Mi cuenta</span>
+                </button>
+            </nav>
+
+            <div class="admin-sidebar-footer">
+                <div class="admin-user">
+                    <span class="avatar avatar-lime" id="userAvatar" aria-hidden="true">M</span>
+                    <div class="admin-user-text">
+                        <strong id="userDisplayName">Cargando…</strong>
+                        <span id="userUsername">@…</span>
+                    </div>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm btn-block" id="logoutBtn">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-log-out"></use></svg>
+                    <span class="btn-label">Cerrar sesión</span>
+                </button>
+                <a class="admin-back-link" href="index.html">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                    Volver al sitio público
+                </a>
+            </div>
+        </aside>
+
+        <div class="admin-backdrop" id="adminBackdrop" hidden></div>
+
+        <div class="admin-main">
+            <header class="admin-topbar">
+                <button type="button" class="admin-menu-btn" id="adminMenuBtn" aria-label="Abrir menú del panel" aria-expanded="false" aria-controls="adminSidebar">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-menu"></use></svg>
+                </button>
+                <span class="admin-topbar-title" id="topbarTitle">Resumen</span>
+                <a class="btn btn-secondary btn-sm admin-topbar-link" href="index.html">
+                    Ver sitio
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-external-link"></use></svg>
+                </a>
+            </header>
+
+            <main class="admin-content" id="adminMain" tabindex="-1">
+                <!-- Resumen -->
+                <section class="admin-view" id="view-resumen" data-view-panel="resumen" aria-labelledby="greeting">
+                    <div class="admin-heading">
+                        <div>
+                            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Panel de gestión</p>
+                            <h1 id="greeting">Hola</h1>
+                            <p class="admin-heading-sub" id="todayDate"></p>
+                        </div>
+                    </div>
+
+                    <div class="admin-stats">
+                        <article class="metric-card">
+                            <span class="metric-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-clipboard-list"></use></svg></span>
+                            <div>
+                                <span class="metric-label">Campañas publicadas</span>
+                                <strong class="metric-value" id="metricCampaigns">0</strong>
+                            </div>
+                        </article>
+                        <article class="metric-card metric-highlight">
+                            <span class="metric-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-inbox"></use></svg></span>
+                            <div>
+                                <span class="metric-label">Solicitudes nuevas</span>
+                                <strong class="metric-value" id="metricNew">0</strong>
+                            </div>
+                        </article>
+                        <article class="metric-card">
+                            <span class="metric-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-users"></use></svg></span>
+                            <div>
+                                <span class="metric-label">Solicitudes totales</span>
+                                <strong class="metric-value" id="metricTotal">0</strong>
+                            </div>
+                        </article>
+                        <article class="metric-card">
+                            <span class="metric-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-heart-handshake"></use></svg></span>
+                            <div>
+                                <span class="metric-label">Propuestas de donación</span>
+                                <strong class="metric-value" id="metricDonations">0</strong>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="admin-grid-2">
+                        <article class="panel-card">
+                            <div class="panel-card-head">
+                                <h2>Últimas solicitudes</h2>
+                                <button type="button" class="link-btn" data-goto="solicitudes">
+                                    Ver todas
+                                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                                </button>
+                            </div>
+                            <div class="recent-list" id="recentCollaborations"></div>
+                        </article>
+
+                        <article class="panel-card">
+                            <div class="panel-card-head">
+                                <h2>Accesos rápidos</h2>
+                            </div>
+                            <div class="quick-actions">
+                                <button type="button" class="quick-action" data-goto="campanas" data-focus="campaignTitle">
+                                    <span class="quick-action-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-plus"></use></svg></span>
+                                    <span><strong>Nueva campaña</strong><small>Publicá una actividad en la página de inicio</small></span>
+                                </button>
+                                <button type="button" class="quick-action" data-goto="solicitudes">
+                                    <span class="quick-action-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-inbox"></use></svg></span>
+                                    <span><strong>Revisar solicitudes</strong><small>Gestioná las propuestas de colaboración recibidas</small></span>
+                                </button>
+                                <button type="button" class="quick-action" data-goto="cuenta">
+                                    <span class="quick-action-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-lock"></use></svg></span>
+                                    <span><strong>Seguridad de la cuenta</strong><small>Cambiá tu contraseña y revisá la sesión</small></span>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Campañas -->
+                <section class="admin-view" id="view-campanas" data-view-panel="campanas" aria-labelledby="campanasTitle" hidden>
+                    <div class="admin-heading">
+                        <div>
+                            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Contenido del sitio</p>
+                            <h1 id="campanasTitle">Campañas y actividades</h1>
+                            <p class="admin-heading-sub">Lo que publiques acá aparece automáticamente en la sección «Proyectos en curso» de la página de inicio.</p>
+                        </div>
+                    </div>
+
+                    <div class="admin-grid-campaigns">
+                        <article class="panel-card">
+                            <div class="panel-card-head">
+                                <h2 id="campaignFormTitle">Alta de campaña o actividad</h2>
+                                <button type="button" class="link-btn" id="cancelEditBtn" hidden>Cancelar edición</button>
+                            </div>
+                            <noscript><p class="form-hint">Activá JavaScript para poder enviar este formulario.</p></noscript>
+                            <form id="campaignForm" class="form-stack" method="post" novalidate>
+                                <input type="hidden" id="campaignId" name="id">
+                                <div class="field">
+                                    <div class="label-row">
+                                        <label for="campaignTitle">Nombre de la campaña <span class="required-mark" aria-hidden="true">*</span></label>
+                                        <span class="char-count"><span id="campaignTitleCount">0</span>/80</span>
+                                    </div>
+                                    <input type="text" id="campaignTitle" name="title" maxlength="80" required placeholder="Ej.: Huertas comunitarias en escuelas" aria-describedby="error-campaignTitle">
+                                    <p class="field-error" id="error-campaignTitle" data-error-for="title" hidden></p>
+                                </div>
+                                <div class="field">
+                                    <div class="label-row">
+                                        <label for="campaignDescription">Descripción <span class="required-mark" aria-hidden="true">*</span></label>
+                                        <span class="char-count"><span id="campaignDescriptionCount">0</span>/600</span>
+                                    </div>
+                                    <textarea id="campaignDescription" name="description" rows="5" maxlength="600" required placeholder="Contá en qué consiste, dónde se realiza y cómo puede participar la comunidad…" aria-describedby="error-campaignDescription"></textarea>
+                                    <p class="field-error" id="error-campaignDescription" data-error-for="description" hidden></p>
+                                </div>
+                                <div class="form-alert" id="campaignFormError" role="alert" hidden></div>
+                                <div class="form-actions">
+                                    <button type="submit" class="btn btn-primary" id="campaignSubmitBtn" disabled>
+                                        <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-plus"></use></svg>
+                                        <span class="btn-label">Agregar campaña</span>
+                                    </button>
+                                </div>
+                            </form>
+                        </article>
+
+                        <article class="panel-card">
+                            <div class="panel-card-head">
+                                <h2>Campañas publicadas</h2>
+                                <span class="pill pill-soft" id="campaignListCount">0</span>
+                            </div>
+                            <div class="campaign-list" id="campaignList"></div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Solicitudes -->
+                <section class="admin-view" id="view-solicitudes" data-view-panel="solicitudes" aria-labelledby="solicitudesTitle" hidden>
+                    <div class="admin-heading">
+                        <div>
+                            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Propuestas recibidas</p>
+                            <h1 id="solicitudesTitle">Solicitudes de colaboración</h1>
+                            <p class="admin-heading-sub">Estos datos son privados y solo se muestran dentro del panel protegido.</p>
+                        </div>
+                        <div class="admin-heading-actions">
+                            <button type="button" class="btn btn-secondary btn-sm" id="refreshCollabsBtn">
+                                <span class="btn-label">Actualizar</span>
+                            </button>
+                            <a class="btn btn-secondary btn-sm" id="exportCsvLink" href="/api/admin/collaborations.csv">
+                                <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-download"></use></svg>
+                                Exportar CSV
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="toolbar">
+                        <div class="filter-group" role="group" aria-label="Filtrar solicitudes por estado">
+                            <button type="button" class="filter-btn is-active" data-filter="todas" aria-pressed="true">Todas <span id="filterCountTodas">0</span></button>
+                            <button type="button" class="filter-btn" data-filter="nueva" aria-pressed="false">Nuevas <span id="filterCountNuevas">0</span></button>
+                            <button type="button" class="filter-btn" data-filter="revisada" aria-pressed="false">Revisadas <span id="filterCountRevisadas">0</span></button>
+                        </div>
+                        <div class="search-box">
+                            <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-search"></use></svg>
+                            <input type="search" id="collabSearch" placeholder="Buscar por nombre, correo o referencia" aria-label="Buscar solicitudes" autocomplete="off">
+                        </div>
+                    </div>
+
+                    <div class="collab-list" id="collabList"></div>
+                </section>
+
+                <!-- Mi cuenta -->
+                <section class="admin-view" id="view-cuenta" data-view-panel="cuenta" aria-labelledby="cuentaTitle" hidden>
+                    <div class="admin-heading">
+                        <div>
+                            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Seguridad</p>
+                            <h1 id="cuentaTitle">Mi cuenta</h1>
+                            <p class="admin-heading-sub">Administrá el acceso al panel de gestión de Mundo Verde.</p>
+                        </div>
+                    </div>
+
+                    <div class="admin-grid-2">
+                        <article class="panel-card">
+                            <div class="panel-card-head">
+                                <h2>Datos de la cuenta</h2>
+                            </div>
+                            <dl class="account-list">
+                                <div>
+                                    <dt>Usuario</dt>
+                                    <dd id="accountUsername">…</dd>
+                                </div>
+                                <div>
+                                    <dt>Nombre y apellido</dt>
+                                    <dd id="accountDisplayName">…</dd>
+                                </div>
+                                <div>
+                                    <dt>Rol</dt>
+                                    <dd>Administración</dd>
+                                </div>
+                                <div>
+                                    <dt>Sesión</dt>
+                                    <dd>Cookie privada HttpOnly · vence automáticamente</dd>
+                                </div>
+                            </dl>
+                            <p class="form-hint">
+                                <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-info"></use></svg>
+                                Por seguridad, al cambiar la contraseña se cierran todas las sesiones abiertas en otros dispositivos.
+                            </p>
+                        </article>
+
+                        <article class="panel-card">
+                            <div class="panel-card-head">
+                                <h2>Cambiar contraseña</h2>
+                            </div>
+                            <noscript><p class="form-hint">Activá JavaScript para poder enviar este formulario.</p></noscript>
+                            <form id="passwordForm" class="form-stack" method="post" novalidate>
+                                <div class="field">
+                                    <label for="currentPassword">Contraseña actual <span class="required-mark" aria-hidden="true">*</span></label>
+                                    <div class="password-wrap">
+                                        <input id="currentPassword" name="currentPassword" type="password" autocomplete="current-password" maxlength="200" required aria-describedby="error-currentPassword">
+                                        <button type="button" class="password-toggle" data-toggle-password="currentPassword" aria-label="Mostrar contraseña" aria-pressed="false">
+                                            <svg class="icon icon-eye" aria-hidden="true"><use href="icons/sprite.svg#icon-eye"></use></svg>
+                                            <svg class="icon icon-eye-off" aria-hidden="true"><use href="icons/sprite.svg#icon-eye-off"></use></svg>
+                                        </button>
+                                    </div>
+                                    <p class="field-error" id="error-currentPassword" data-error-for="currentPassword" hidden></p>
+                                </div>
+                                <div class="field">
+                                    <label for="newPassword">Contraseña nueva <span class="required-mark" aria-hidden="true">*</span></label>
+                                    <div class="password-wrap">
+                                        <input id="newPassword" name="newPassword" type="password" autocomplete="new-password" maxlength="200" required aria-describedby="passwordStrengthLabel error-newPassword">
+                                        <button type="button" class="password-toggle" data-toggle-password="newPassword" aria-label="Mostrar contraseña" aria-pressed="false">
+                                            <svg class="icon icon-eye" aria-hidden="true"><use href="icons/sprite.svg#icon-eye"></use></svg>
+                                            <svg class="icon icon-eye-off" aria-hidden="true"><use href="icons/sprite.svg#icon-eye-off"></use></svg>
+                                        </button>
+                                    </div>
+                                    <div class="password-strength" id="passwordStrength" data-strength="0" aria-hidden="true">
+                                        <span></span><span></span><span></span><span></span>
+                                    </div>
+                                    <p class="form-hint" id="passwordStrengthLabel">Mínimo 10 caracteres, combinando letras y números.</p>
+                                    <p class="field-error" id="error-newPassword" data-error-for="newPassword" hidden></p>
+                                </div>
+                                <div class="field">
+                                    <label for="confirmPassword">Repetir contraseña nueva <span class="required-mark" aria-hidden="true">*</span></label>
+                                    <div class="password-wrap">
+                                        <input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" maxlength="200" required aria-describedby="error-confirmPassword">
+                                        <button type="button" class="password-toggle" data-toggle-password="confirmPassword" aria-label="Mostrar contraseña" aria-pressed="false">
+                                            <svg class="icon icon-eye" aria-hidden="true"><use href="icons/sprite.svg#icon-eye"></use></svg>
+                                            <svg class="icon icon-eye-off" aria-hidden="true"><use href="icons/sprite.svg#icon-eye-off"></use></svg>
+                                        </button>
+                                    </div>
+                                    <p class="field-error" id="error-confirmPassword" data-error-for="confirmPassword" hidden></p>
+                                </div>
+                                <div class="form-alert" id="passwordFormError" role="alert" hidden></div>
+                                <div class="form-actions">
+                                    <button type="submit" class="btn btn-primary" id="passwordSubmitBtn" disabled>
+                                        <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-shield-check"></use></svg>
+                                        <span class="btn-label">Actualizar contraseña</span>
+                                    </button>
+                                </div>
+                            </form>
+                        </article>
+                    </div>
+                </section>
+            </main>
+            <p class="admin-credit">Desarrollado por <strong>Eric Gabriel Castillo</strong> · Comisión 6</p>
+        </div>
+    </div>
+
+    <!-- Diálogo de confirmación -->
+    <dialog class="confirm-dialog" id="confirmDialog" aria-labelledby="confirmTitle" aria-describedby="confirmMessage">
+        <div class="confirm-body">
+            <span class="confirm-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-triangle-alert"></use></svg></span>
+            <h2 id="confirmTitle">Confirmar acción</h2>
+            <p id="confirmMessage"></p>
+            <div class="confirm-actions">
+                <button type="button" class="btn btn-secondary" id="confirmCancel">Cancelar</button>
+                <button type="button" class="btn btn-danger" id="confirmAccept">Confirmar</button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Notificaciones -->
+    <div class="toast-region" id="toastRegion" role="status" aria-live="polite" aria-atomic="false"></div>
+
+    <!-- Plantillas (se completan siempre con textContent, nunca con HTML del servidor) -->
+    <template id="tpl-campaign">
+        <article class="campaign-item">
+            <div class="campaign-item-main">
+                <div class="campaign-item-head">
+                    <h3 class="campaign-item-title" data-field="title"></h3>
+                    <span class="pill pill-soft" data-field="index"></span>
+                </div>
+                <p class="campaign-item-desc" data-field="description"></p>
+                <p class="campaign-item-meta">Última actualización: <span data-field="updated"></span></p>
+            </div>
+            <div class="campaign-item-actions">
+                <button type="button" class="icon-btn" data-action="edit" aria-label="Editar campaña" title="Editar">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-pencil"></use></svg>
+                </button>
+                <button type="button" class="icon-btn icon-btn-danger" data-action="delete" aria-label="Eliminar campaña" title="Eliminar">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-trash-2"></use></svg>
+                </button>
+            </div>
+        </article>
+    </template>
+
+    <template id="tpl-recent">
+        <div class="recent-item">
+            <span class="avatar avatar-green" data-field="initials" aria-hidden="true"></span>
+            <div class="recent-item-body">
+                <div class="recent-item-top">
+                    <strong data-field="name"></strong>
+                    <span class="badge" data-field="type"></span>
+                </div>
+                <p data-field="detail"></p>
+                <span class="recent-item-meta"><span data-field="reference"></span> · <span data-field="date"></span></span>
+            </div>
+            <span class="status-pill" data-field="status"></span>
+        </div>
+    </template>
+
+    <template id="tpl-collab">
+        <article class="collab-card">
+            <div class="collab-head">
+                <div class="collab-person">
+                    <span class="avatar avatar-green" data-field="initials" aria-hidden="true"></span>
+                    <div>
+                        <h3 data-field="name"></h3>
+                        <a class="collab-email" data-field="email"></a>
+                    </div>
+                </div>
+                <div class="collab-badges">
+                    <span class="badge" data-field="type"></span>
+                    <span class="status-pill" data-field="status"></span>
+                </div>
+            </div>
+            <p class="collab-detail" data-field="detail"></p>
+            <div class="collab-meta">
+                <span><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-file-text"></use></svg><span data-field="reference"></span></span>
+                <span><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-calendar"></use></svg><span data-field="date"></span></span>
+            </div>
+            <div class="collab-actions">
+                <a class="btn btn-secondary btn-sm" data-action="reply" href="#">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-mail"></use></svg>
+                    Responder
+                </a>
+                <button type="button" class="btn btn-secondary btn-sm" data-action="toggle">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-check"></use></svg>
+                    <span data-field="toggleLabel">Marcar como revisada</span>
+                </button>
+                <button type="button" class="btn btn-ghost-danger btn-sm" data-action="delete">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-trash-2"></use></svg>
+                    Eliminar
+                </button>
+            </div>
+        </article>
+    </template>
+
+    <template id="tpl-empty">
+        <div class="empty-state">
+            <span class="empty-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-inbox"></use></svg></span>
+            <strong data-field="title"></strong>
+            <p data-field="text"></p>
+        </div>
+    </template>
+</body>
+</html>
