@@ -1,0 +1,11 @@
+# Normaliza los finales de línea de los archivos de texto
+* text=auto eol=lf
+
+# Recursos binarios (sin conversiones de línea ni diff de texto)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.woff2 binary
+*.mp4 binary
