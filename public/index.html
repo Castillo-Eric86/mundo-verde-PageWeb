@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<!-- Página de inicio de Mundo Verde: portada, proyectos, galería y video. -->
+<html lang="es" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mundo Verde | Organización ambiental</title>
+    <meta name="description" content="Mundo Verde es una organización ambiental sin fines de lucro de Hurlingham que concientiza, educa y moviliza a las nuevas generaciones para cuidar el planeta.">
+    <meta name="theme-color" content="#12231b">
+    <meta property="og:title" content="Mundo Verde | Organización ambiental">
+    <meta property="og:description" content="Lo que dejaremos en este mundo. Conocé nuestros proyectos, nuestro plan a futuro y sumate como voluntario/a.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:image" content="multimedia/hero-mundo-verde-1920.webp">
+    <link rel="icon" type="image/png" href="multimedia/favicon.png">
+    <link rel="apple-touch-icon" href="multimedia/apple-touch-icon.png">
+    <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/manrope-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/home.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Mundo Verde — Inicio">
+                <img src="multimedia/logo-mundo-verde.webp" alt="" width="46" height="53" class="brand-logo">
+                <span class="brand-text">
+                    <span class="brand-name">Mundo Verde</span>
+                    <span class="brand-tagline">Organización ambiental</span>
+                </span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú de navegación">
+                <svg class="icon icon-open" aria-hidden="true"><use href="icons/sprite.svg#icon-menu"></use></svg>
+                <svg class="icon icon-close" aria-hidden="true"><use href="icons/sprite.svg#icon-x"></use></svg>
+            </button>
+
+            <nav class="primary-nav" id="primaryNav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="index.html" aria-current="page">Inicio</a></li>
+                    <li><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                    <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li><a class="nav-link" href="#planes">Plan a futuro</a></li>
+                    <li><a class="nav-link" href="#galeria">Galería</a></li>
+                    <li><a class="nav-link" href="#testimonios">Testimonios</a></li>
+                    <li>
+                        <a class="nav-link nav-link-access" href="acceso.html" aria-label="Acceso para miembros">
+                            <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-lock"></use></svg>
+                            Acceso
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link nav-link-cta" href="quierocolaborar.html">
+                            <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-hand-heart"></use></svg>
+                            Quiero colaborar
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <!-- Portada -->
+        <section class="hero" aria-labelledby="heroTitle">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">
+                        <span class="eyebrow-dot" aria-hidden="true"></span>
+                        Organización ambiental · Desde 2021
+                    </p>
+                    <h1 id="heroTitle">Lo que dejaremos en <em>este mundo</em></h1>
+                    <p class="hero-lead">
+                        Concientizamos y movilizamos a las nuevas generaciones para cuidar el planeta.
+                        Sembramos hoy las acciones que darán fruto en las comunidades del mañana.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary btn-lg" href="quierocolaborar.html">
+                            Quiero colaborar
+                            <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                        </a>
+                        <a class="btn btn-secondary btn-lg" href="#proyectos">Conocé los proyectos</a>
+                    </div>
+                    <ul class="hero-points" aria-label="Características de la organización">
+                        <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-check"></use></svg> Sin fines de lucro</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-check"></use></svg> Trabajo voluntario</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-check"></use></svg> Todo el AMBA</li>
+                    </ul>
+                </div>
+
+                <div class="hero-art">
+                    <figure class="hero-figure">
+                        <img src="multimedia/hero-mundo-verde-1920.webp"
+                             srcset="multimedia/hero-mundo-verde-960.webp 960w, multimedia/hero-mundo-verde-1920.webp 1920w"
+                             sizes="(max-width: 960px) 92vw, 46vw"
+                             alt="Ilustración de un rostro humano formado por ramas y hojas verdes, símbolo del vínculo entre las personas y la naturaleza"
+                             width="1920" height="1097" fetchpriority="high" decoding="async">
+                        <figcaption class="hero-caption">
+                            <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-sprout"></use></svg>
+                            <div>
+                                <strong>10.000 árboles nativos</strong>
+                                <span>Meta 2026 · Reforestación</span>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Indicadores -->
+        <section class="stats-band" aria-label="Mundo Verde en números">
+            <div class="container">
+                <dl class="stats-card">
+                    <div class="stat">
+                        <dt>Año de creación</dt>
+                        <dd>2021</dd>
+                    </div>
+                    <div class="stat">
+                        <dt>Escuelas participantes</dt>
+                        <dd>+15</dd>
+                    </div>
+                    <div class="stat">
+                        <dt>Ciudades alcanzadas</dt>
+                        <dd>3</dd>
+                    </div>
+                    <div class="stat">
+                        <dt>Árboles nativos al 2026</dt>
+                        <dd>10.000</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Quiénes somos y misión -->
+        <section class="section" id="nosotros" aria-labelledby="nosotrosTitle">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Quiénes somos</p>
+                    <h2 id="nosotrosTitle">Pequeñas acciones colectivas, <em>un legado duradero</em></h2>
+                    <p class="section-lead">
+                        Desde Hurlingham trabajamos junto a voluntarios, educadores, líderes comunitarios y aliados
+                        estratégicos para impulsar proyectos ambientales, educativos y de acción social solidaria.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <article class="about-card" data-reveal>
+                        <span class="icon-badge icon-badge-lg" aria-hidden="true">
+                            <svg class="icon"><use href="icons/sprite.svg#icon-users"></use></svg>
+                        </span>
+                        <h3>¿Quiénes somos?</h3>
+                        <p>
+                            Mundo Verde es una organización sin fines de lucro comprometida con sembrar hoy las acciones
+                            que darán fruto en las generaciones del mañana. Creemos que cada persona tiene el poder de
+                            impactar positivamente en su comunidad y que las pequeñas acciones colectivas pueden
+                            transformarse en un legado duradero.
+                        </p>
+                        <p>
+                            Desde nuestra creación en 2021 trabajamos en conjunto con voluntarios, educadores, líderes
+                            comunitarios y aliados estratégicos para impulsar proyectos enfocados en el medio ambiente,
+                            la educación y la acción social solidaria.
+                        </p>
+                        <blockquote class="about-quote">
+                            «Lo que dejaremos en este mundo» no es solo un mensaje: es nuestro propósito.
+                        </blockquote>
+                    </article>
+
+                    <article class="about-card about-card-accent" data-reveal>
+                        <span class="icon-badge icon-badge-lg" aria-hidden="true">
+                            <svg class="icon"><use href="icons/sprite.svg#icon-target"></use></svg>
+                        </span>
+                        <h3>Nuestra misión en este mundo</h3>
+                        <p>
+                            Somos una organización que se centra en la concientización medioambiental y en la preservación
+                            de la naturaleza. Promovemos acciones que inspiran un cambio hacia el entorno que habitamos:
+                            nuestro objetivo es educar, movilizar y acompañar a las personas y comunidades que buscan una
+                            convivencia más respetuosa y responsable con el planeta.
+                        </p>
+                        <p>
+                            A través de campañas, talleres, proyectos comunitarios y acciones directas buscamos proteger
+                            los ecosistemas naturales y fomentar el desarrollo sostenible, para que las generaciones
+                            futuras no sufran las consecuencias de los daños ambientales de la actualidad.
+                        </p>
+                        <ul class="chip-list" aria-label="Ejes de trabajo">
+                            <li class="chip"><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-graduation-cap"></use></svg> Educación ambiental</li>
+                            <li class="chip"><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-users"></use></svg> Acción comunitaria</li>
+                            <li class="chip"><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-recycle"></use></svg> Desarrollo sostenible</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos en curso -->
+        <section class="section section-soft" id="proyectos" aria-labelledby="proyectosTitle">
+            <div class="container">
+                <div class="section-head section-head-split" data-reveal>
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> En marcha</p>
+                        <h2 id="proyectosTitle">Proyectos en <em>curso</em></h2>
+                        <p class="section-lead">
+                            Estas son las iniciativas que ya están creciendo en escuelas, barrios y ecosistemas.
+                            El equipo de Mundo Verde las actualiza desde el panel de gestión.
+                        </p>
+                    </div>
+                    <a class="btn btn-primary" href="quierocolaborar.html">
+                        Sumarme a un proyecto
+                        <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                    </a>
+                </div>
+
+                <p class="loading-text" id="campaignsStatus" role="status">
+                    <svg class="icon spin" aria-hidden="true"><use href="icons/sprite.svg#icon-loader-circle"></use></svg>
+                    Cargando proyectos…
+                </p>
+                <div class="projects-grid" id="campaignsGrid" aria-live="polite"></div>
+                <noscript>
+                    <p class="noscript-note">Activá JavaScript para ver los proyectos actualizados desde el panel de gestión.</p>
+                </noscript>
+            </div>
+        </section>
+
+        <!-- Plan a futuro -->
+        <section class="section" id="planes" aria-labelledby="planesTitle">
+            <div class="container">
+                <div class="section-head section-head-center" data-reveal>
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Hoja de ruta</p>
+                    <h2 id="planesTitle">Nuestro plan <em>a futuro</em></h2>
+                    <p class="section-lead">
+                        En Mundo Verde no nos quedamos quietos: soñamos en verde y trabajamos en serio. Ya sembramos
+                        bastante, pero sabemos que aún queda mucho bosque por crecer. Estos son nuestros próximos pasos.
+                    </p>
+                </div>
+
+                <div class="plans-grid">
+                    <article class="plan-card plan-featured plan-span-7" data-reveal>
+                        <span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-school"></use></svg></span>
+                        <span class="plan-tag">Programa estrella</span>
+                        <h3>Una escuela verde, en cada barrio</h3>
+                        <p>
+                            Queremos ir más allá de los talleres sueltos. Estamos desarrollando el programa
+                            <strong>«Escuela Viva»</strong>, con el que acompañaremos durante todo un año lectivo a
+                            10 escuelas públicas con huertas, compostaje, actividades al aire libre y energía solar básica.
+                            No buscamos invadir contenidos, sino abrir la puerta a una nueva forma de aprender (y respirar).
+                        </p>
+                    </article>
+
+                    <article class="plan-card plan-span-5" data-reveal>
+                        <span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-bike"></use></svg></span>
+                        <h3>Barrios en movimiento</h3>
+                        <p>
+                            El aire de nuestras ciudades pide ayuda. Por eso estamos armando el proyecto
+                            <strong>«Movete Verde»</strong>: bicicleteadas comunitarias, reparación de bicis, estaciones
+                            de agua gratuita y mini talleres sobre movilidad sustentable. ¿Lo mejor? Lo pensamos con
+                            vecinos, no desde la oficina.
+                        </p>
+                    </article>
+
+                    <article class="plan-card plan-span-4" data-reveal>
+                        <span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-globe"></use></svg></span>
+                        <h3>Mundo Verde Digital</h3>
+                        <p>
+                            Sabemos que no todo pasa en la calle. Estamos diseñando una plataforma virtual donde
+                            cualquiera pueda anotarse como voluntario, proponer campañas o acceder a recursos como
+                            plantillas, manuales y mapas de reciclaje. Queremos que ser activista ambiental no sea
+                            difícil ni excluyente.
+                        </p>
+                    </article>
+
+                    <article class="plan-card plan-span-4" data-reveal>
+                        <span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-map"></use></svg></span>
+                        <h3>Ampliación del alcance territorial</h3>
+                        <p>
+                            Nuestro objetivo es llegar a más regiones del país, especialmente a aquellas que enfrentan
+                            problemáticas ambientales graves como deforestación, contaminación de ríos o falta de
+                            servicios de reciclaje. Buscaremos alianzas con municipios y organizaciones locales.
+                        </p>
+                    </article>
+
+                    <article class="plan-card plan-span-4" data-reveal>
+                        <span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-shield-check"></use></svg></span>
+                        <h3>Transparencia y tecnología</h3>
+                        <p>
+                            Implementaremos un sistema digital de seguimiento de proyectos y donaciones para que
+                            nuestros colaboradores puedan ver en qué se transforman sus aportes.
+                        </p>
+                    </article>
+
+                    <article class="plan-card plan-span-6" data-reveal>
+                        <span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-sun"></use></svg></span>
+                        <h3>Energía para todos</h3>
+                        <p>
+                            Buscamos lanzar un programa de acceso a energía solar comunitaria, con kits básicos para
+                            escuelas rurales y centros comunitarios. Queremos que la transición energética no sea solo
+                            para empresas, sino para la gente común.
+                        </p>
+                    </article>
+
+                    <article class="plan-card plan-span-6" data-reveal>
+                        <span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-wind"></use></svg></span>
+                        <h3>Aire limpio, calles vivas</h3>
+                        <p>
+                            Queremos monitorear la calidad del aire en barrios urbanos e impulsar microbosques urbanos
+                            y techos verdes. Vamos a trabajar con universidades y municipios para que cada árbol nuevo
+                            tenga un propósito claro: enfriar, purificar, habitar.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galería -->
+        <section class="section section-soft" id="galeria" aria-labelledby="galeriaTitle">
+            <div class="container">
+                <div class="section-head section-head-center" data-reveal>
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Galería</p>
+                    <h2 id="galeriaTitle">Momentos que <em>ya brotaron</em></h2>
+                    <p class="section-lead">
+                        Imágenes de nuestras jornadas de reforestación, limpieza de ríos, talleres en escuelas y
+                        acompañamiento a las familias. Hacé clic en una foto para ampliarla.
+                    </p>
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid">
+                    <button type="button" class="gallery-item gallery-item-featured" aria-haspopup="dialog"
+                            data-full="multimedia/reforestacion-bosques.webp"
+                            data-caption="Reforestación de Mundo Verde junto a ciudadanos voluntarios"
+                            aria-label="Ampliar imagen: Reforestación de Mundo Verde junto a ciudadanos voluntarios">
+                        <img src="multimedia/reforestacion-bosques-800.webp"
+                             srcset="multimedia/reforestacion-bosques-800.webp 800w, multimedia/reforestacion-bosques.webp 1600w"
+                             sizes="(max-width: 620px) 92vw, (max-width: 1024px) 94vw, 560px"
+                             alt="Voluntarios plantando árboles nativos en una zona de reforestación" width="1600" height="1067" loading="lazy" decoding="async">
+                        <span class="gallery-caption">
+                            <span class="gallery-tag">Reforestación</span>
+                            <span class="gallery-title">Plantando árboles nativos con voluntarios</span>
+                        </span>
+                        <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-image"></use></svg></span>
+                    </button>
+
+                    <button type="button" class="gallery-item" aria-haspopup="dialog"
+                            data-full="multimedia/conciencia-ambiental-escuela.webp"
+                            data-caption="Enseñanza a niños sobre el medio ambiente en escuelas"
+                            aria-label="Ampliar imagen: Enseñanza a niños sobre el medio ambiente en escuelas">
+                        <img src="multimedia/conciencia-ambiental-escuela-480.webp"
+                             srcset="multimedia/conciencia-ambiental-escuela-480.webp 480w, multimedia/conciencia-ambiental-escuela.webp 833w"
+                             sizes="(max-width: 620px) 92vw, (max-width: 1024px) 46vw, 270px"
+                             alt="Docente enseñando a un grupo de niños en una escuela" width="833" height="460" loading="lazy" decoding="async">
+                        <span class="gallery-caption">
+                            <span class="gallery-tag">Educación</span>
+                            <span class="gallery-title">Conciencia ambiental en la escuela</span>
+                        </span>
+                        <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-image"></use></svg></span>
+                    </button>
+
+                    <button type="button" class="gallery-item" aria-haspopup="dialog"
+                            data-full="multimedia/limpieza-rios.webp"
+                            data-caption="Limpieza y desintoxicación de ríos junto a voluntarios y municipios"
+                            aria-label="Ampliar imagen: Limpieza y desintoxicación de ríos">
+                        <img src="multimedia/limpieza-rios-800.webp"
+                             srcset="multimedia/limpieza-rios-800.webp 800w, multimedia/limpieza-rios.webp 1600w"
+                             sizes="(max-width: 620px) 92vw, (max-width: 1024px) 46vw, 270px"
+                             alt="Voluntarios retirando residuos de la orilla de un río" width="1600" height="1077" loading="lazy" decoding="async">
+                        <span class="gallery-caption">
+                            <span class="gallery-tag">Ríos</span>
+                            <span class="gallery-title">Limpieza y recuperación de riberas</span>
+                        </span>
+                        <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-image"></use></svg></span>
+                    </button>
+
+                    <button type="button" class="gallery-item" aria-haspopup="dialog"
+                            data-full="multimedia/curso-ambientalista.webp"
+                            data-caption="Concientización del medio ambiente mediante eventos y cursos"
+                            aria-label="Ampliar imagen: Concientización del medio ambiente mediante eventos y cursos">
+                        <img src="multimedia/curso-ambientalista-800.webp"
+                             srcset="multimedia/curso-ambientalista-800.webp 800w, multimedia/curso-ambientalista.webp 1600w"
+                             sizes="(max-width: 620px) 92vw, (max-width: 1024px) 46vw, 270px"
+                             alt="Participantes de un curso y evento ambiental al aire libre" width="1600" height="968" loading="lazy" decoding="async">
+                        <span class="gallery-caption">
+                            <span class="gallery-tag">Formación</span>
+                            <span class="gallery-title">Cursos y eventos ambientales</span>
+                        </span>
+                        <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-image"></use></svg></span>
+                    </button>
+
+                    <button type="button" class="gallery-item" aria-haspopup="dialog"
+                            data-full="multimedia/desarrollo-ecologico-hogar.webp"
+                            data-caption="Implementación del desarrollo ecológico en el hogar"
+                            aria-label="Ampliar imagen: Implementación del desarrollo ecológico en el hogar">
+                        <img src="multimedia/desarrollo-ecologico-hogar-800.webp"
+                             srcset="multimedia/desarrollo-ecologico-hogar-800.webp 800w, multimedia/desarrollo-ecologico-hogar.webp 1201w"
+                             sizes="(max-width: 620px) 92vw, (max-width: 1024px) 46vw, 270px"
+                             alt="Personas incorporando hábitos sostenibles como compostaje y separación de residuos en su casa" width="1201" height="628" loading="lazy" decoding="async">
+                        <span class="gallery-caption">
+                            <span class="gallery-tag">Hogar</span>
+                            <span class="gallery-title">Hábitos sostenibles en casa</span>
+                        </span>
+                        <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-image"></use></svg></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ubicación y video -->
+        <section class="section" id="ubicacion" aria-labelledby="ubicacionTitle">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Dónde estamos</p>
+                    <h2 id="ubicacionTitle">¡Nuestro <em>espacio!</em></h2>
+                    <p class="section-lead">
+                        Estamos en Hurlingham, pero operamos para todo el AMBA. Te asesoramos sobre los problemas
+                        ambientales de tu zona y te invitamos a sumarte de forma presencial a nuestros proyectos.
+                    </p>
+                </div>
+
+                <div class="place-grid">
+                    <article class="place-card" data-reveal>
+                        <div class="place-map">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.42723950049!2d-58.640226923793435!3d-34.618642172949016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb8d055e548bf%3A0x738f85ea67aeabe5!2sUniversidad%20Nacional%20de%20Hurlingham!5e0!3m2!1ses-419!2sar!4v1751244232842!5m2!1ses-419!2sar"
+                                title="Mapa de ubicación de Mundo Verde en Hurlingham, Buenos Aires"
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                        </div>
+                        <div class="place-body">
+                            <h3>Hurlingham, Buenos Aires</h3>
+                            <p>
+                                Nuestro punto de encuentro está en Hurlingham, cerca de la Universidad Nacional de
+                                Hurlingham. Coordinamos jornadas presenciales en distintos puntos del AMBA.
+                            </p>
+                            <ul class="place-list">
+                                <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-map-pin"></use></svg> Sede y encuentros: Hurlingham</li>
+                                <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-users"></use></svg> Voluntariado presencial en todo el AMBA</li>
+                                <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-graduation-cap"></use></svg> Talleres y asesorías para escuelas y familias</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="place-card place-card-video" data-reveal>
+                        <div class="video-frame">
+                            <video controls preload="metadata" playsinline poster="multimedia/reforestacion-bosques-800.webp" width="640" height="360">
+                                <source src="multimedia/reforestar-argentina.mp4" type="video/mp4">
+                                Tu navegador no soporta la reproducción de video HTML5.
+                                <a href="multimedia/reforestar-argentina.mp4">Descargá el video</a>.
+                            </video>
+                        </div>
+                        <div class="place-body">
+                            <h3>Reforestar y convertir este lugar en un <em>Mundo</em> más <em>Verde</em></h3>
+                            <p>
+                                Cada árbol plantado es una promesa a futuro. Mirá el video de nuestra campaña de
+                                reforestación y enterate de cómo participar en la próxima jornada.
+                            </p>
+                            <a class="btn btn-secondary" href="quierocolaborar.html">
+                                Quiero sumarme a la reforestación
+                                <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video destacado -->
+        <section class="section section-dark" aria-labelledby="historiaTitle">
+            <div class="container video-feature">
+                <div class="video-feature-copy" data-reveal>
+                    <p class="eyebrow eyebrow-light"><span class="eyebrow-dot" aria-hidden="true"></span> Lo que hicimos</p>
+                    <h2 id="historiaTitle">Historias que ya están <em>creciendo</em></h2>
+                    <p class="section-lead section-lead-light">
+                        En Mundo Verde nos comprometemos a brindarte toda la ayuda necesaria para cuidar el medio
+                        ambiente. Este video resume parte del camino que recorrimos junto a voluntarios, escuelas y
+                        comunidades.
+                    </p>
+                    <ul class="check-list check-list-light">
+                        <li><span class="check-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-check"></use></svg></span> Talleres de educación ambiental en escuelas primarias</li>
+                        <li><span class="check-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-check"></use></svg></span> Jornadas de limpieza y recuperación de ríos y riberas</li>
+                        <li><span class="check-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-check"></use></svg></span> Plantación de árboles nativos y acompañamiento a familias</li>
+                    </ul>
+                    <a class="btn btn-light" href="quierocolaborar.html">
+                        Ser parte de la próxima historia
+                        <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                    </a>
+                </div>
+                <div class="video-feature-frame" data-reveal>
+                    <div class="ratio-16-9">
+                        <iframe src="https://www.youtube-nocookie.com/embed/WRhYJFtxWH4"
+                                title="Video de Mundo Verde: lo que hicimos"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen></iframe>
+                    </div>
+                    <a class="video-external" href="https://www.youtube.com/watch?v=WRhYJFtxWH4" target="_blank" rel="noopener noreferrer">
+                        Ver en YouTube
+                        <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-external-link"></use></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonios -->
+        <section class="section" id="testimonios" aria-labelledby="testimoniosTitle">
+            <div class="container">
+                <div class="section-head section-head-center" data-reveal>
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Testimonios</p>
+                    <h2 id="testimoniosTitle">Voces que nos <em>impulsan</em></h2>
+                    <p class="section-lead">
+                        Personas, familias y escuelas que ya vivieron la experiencia de trabajar junto a Mundo Verde.
+                    </p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <figure class="testimonial-card" data-reveal>
+                        <svg class="testimonial-quote-icon" aria-hidden="true"><use href="icons/sprite.svg#icon-quote"></use></svg>
+                        <blockquote>
+                            <p>«Brindaron ayuda al río de mi pueblo, que estaba contaminado por la falta de conciencia ambiental. ¡Muchas gracias por la ayuda!»</p>
+                        </blockquote>
+                        <figcaption>
+                            <span class="avatar avatar-green" aria-hidden="true">FP</span>
+                            <span><strong>Florencia Pérez</strong><small>Panadera · Voluntaria en limpieza de ríos</small></span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="testimonial-card" data-reveal>
+                        <svg class="testimonial-quote-icon" aria-hidden="true"><use href="icons/sprite.svg#icon-quote"></use></svg>
+                        <blockquote>
+                            <p>«En las inmediaciones de mi ciudad se habían quemado varios bosques por pirómanos. Gracias a Mundo Verde recibimos mano de obra para reforestar y su conocimiento para cuidar los árboles.»</p>
+                        </blockquote>
+                        <figcaption>
+                            <span class="avatar avatar-sage" aria-hidden="true">MP</span>
+                            <span><strong>Marcos Páez</strong><small>Universitario · Voluntario en reparación ambiental</small></span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="testimonial-card" data-reveal>
+                        <svg class="testimonial-quote-icon" aria-hidden="true"><use href="icons/sprite.svg#icon-quote"></use></svg>
+                        <blockquote>
+                            <p>«Pedí ayuda para reducir el gasto ambiental en mi casa; me respondieron rápida y eficazmente y siguieron de cerca cada una de mis consultas posteriores.»</p>
+                        </blockquote>
+                        <figcaption>
+                            <span class="avatar avatar-lime" aria-hidden="true">MG</span>
+                            <span><strong>Martina González</strong><small>Jubilada · Voluntaria en ambientalización de su hogar</small></span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="testimonial-card" data-reveal>
+                        <svg class="testimonial-quote-icon" aria-hidden="true"><use href="icons/sprite.svg#icon-quote"></use></svg>
+                        <blockquote>
+                            <p>«Les pedí que compartieran su conocimiento ambiental con mis alumnos. Fueron breves y claros con las reuniones y además ofrecieron fechas cercanas a las que necesitábamos.»</p>
+                        </blockquote>
+                        <figcaption>
+                            <span class="avatar avatar-forest" aria-hidden="true">SM</span>
+                            <span><strong>Santiago Márquez</strong><small>Director de escuela</small></span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Llamado a la acción -->
+        <section class="section section-cta" aria-labelledby="ctaTitle">
+            <div class="container">
+                <div class="cta-banner" data-reveal>
+                    <div class="cta-copy">
+                        <p class="eyebrow eyebrow-light"><span class="eyebrow-dot" aria-hidden="true"></span> Sumate</p>
+                        <h2 id="ctaTitle">¿Querés ser parte del <em>cambio?</em></h2>
+                        <p>
+                            Podés colaborar con una donación, sumarte como voluntario/a en nuestras jornadas o
+                            difundir las campañas en tu comunidad. Cada aporte cuenta.
+                        </p>
+                    </div>
+                    <div class="cta-actions">
+                        <a class="btn btn-light btn-lg" href="quierocolaborar.html">
+                            Quiero colaborar
+                            <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                        </a>
+                        <a class="btn btn-ghost-light" href="acceso.html">Ya soy miembro</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand brand-footer" href="index.html" aria-label="Mundo Verde — Inicio">
+                    <img src="multimedia/logo-mundo-verde.webp" alt="" width="42" height="49" class="brand-logo">
+                    <span class="brand-text">
+                        <span class="brand-name">Mundo Verde</span>
+                        <span class="brand-tagline">Organización ambiental</span>
+                    </span>
+                </a>
+                <p>
+                    Organización sin fines de lucro que siembra hoy las acciones que darán fruto en las
+                    generaciones del mañana.
+                </p>
+                <p class="footer-location">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-map-pin"></use></svg>
+                    Hurlingham, Buenos Aires · Todo el AMBA
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Explorá</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="#nosotros">Quiénes somos</a></li>
+                    <li><a href="#proyectos">Proyectos en curso</a></li>
+                    <li><a href="#planes">Plan a futuro</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Sumate</h3>
+                <ul>
+                    <li><a href="quierocolaborar.html">Quiero colaborar</a></li>
+                    <li><a href="quierocolaborar.html#formulario">Donar</a></li>
+                    <li><a href="quierocolaborar.html#formulario">Ser voluntario/a</a></li>
+                    <li><a href="quierocolaborar.html#formulario">Difundir campañas</a></li>
+                    <li><a href="acceso.html">Acceso para miembros</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <ul class="footer-contact">
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-map-pin"></use></svg> Hurlingham, Buenos Aires</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-users"></use></svg> Atención en todo el AMBA</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-mail"></use></svg> Propuestas por el formulario de colaboración</li>
+                </ul>
+                <a class="btn btn-outline-light btn-sm" href="quierocolaborar.html">
+                    Hacer una propuesta
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                </a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span id="year">2026</span> Mundo Verde · Contenido bajo licencia CC BY-NC 4.0</p>
+            <p>Proyecto final · Autor: <strong>Eric Gabriel Castillo</strong> · Comisión 6</p>
+        </div>
+    </footer>
+
+    <!-- Visor de galería -->
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightboxCaption">
+        <div class="lightbox-inner">
+            <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar galería">
+                <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-x"></use></svg>
+            </button>
+            <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Imagen anterior">
+                <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-chevron-left"></use></svg>
+            </button>
+            <figure class="lightbox-figure">
+                <img id="lightboxImage" alt="">
+                <figcaption>
+                    <span id="lightboxCaption"></span>
+                    <span class="lightbox-count" id="lightboxCount" aria-hidden="true"></span>
+                </figcaption>
+            </figure>
+            <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Imagen siguiente">
+                <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-chevron-right"></use></svg>
+            </button>
+        </div>
+    </dialog>
+</body>
+</html>

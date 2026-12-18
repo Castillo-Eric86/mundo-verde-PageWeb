@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!-- Página de error 404. Usa rutas absolutas (empezando con /) para funcionar en cualquier URL anidada. -->
+<html lang="es" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Página no encontrada | Mundo Verde</title>
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#12231b">
+    <link rel="icon" type="image/png" href="/multimedia/favicon.png">
+    <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/manrope-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/styles.css">
+    <script src="/js/common.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a class="brand" href="/index.html" aria-label="Mundo Verde — Inicio">
+                <img src="/multimedia/logo-mundo-verde.webp" alt="" width="46" height="53" class="brand-logo">
+                <span class="brand-text">
+                    <span class="brand-name">Mundo Verde</span>
+                    <span class="brand-tagline">Organización ambiental</span>
+                </span>
+            </a>
+            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú de navegación">
+                <svg class="icon icon-open" aria-hidden="true"><use href="/icons/sprite.svg#icon-menu"></use></svg>
+                <svg class="icon icon-close" aria-hidden="true"><use href="/icons/sprite.svg#icon-x"></use></svg>
+            </button>
+            <nav class="primary-nav" id="primaryNav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="/index.html">Inicio</a></li>
+                    <li><a class="nav-link" href="/index.html#proyectos">Proyectos</a></li>
+                    <li>
+                        <a class="nav-link nav-link-access" href="/acceso.html" aria-label="Acceso para miembros">
+                            <svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg#icon-lock"></use></svg>
+                            Acceso
+                        </a>
+                    </li>
+                    <li><a class="nav-link nav-link-cta" href="/quierocolaborar.html">Quiero colaborar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="page-hero" aria-labelledby="notFoundTitle">
+            <div class="container page-hero-inner">
+                <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Error 404</p>
+                <h1 id="notFoundTitle">Esta <em>rama</em> no existe todavía</h1>
+                <p class="page-hero-lead">
+                    La página que buscás no está disponible: puede que el enlace esté mal escrito
+                    o que el contenido se haya movido.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary btn-lg" href="/index.html">
+                        Volver al inicio
+                        <svg class="icon" aria-hidden="true"><use href="/icons/sprite.svg#icon-arrow-right"></use></svg>
+                    </a>
+                    <a class="btn btn-secondary btn-lg" href="/quierocolaborar.html">Quiero colaborar</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="about-grid">
+                    <article class="about-card">
+                        <span class="icon-badge icon-badge-lg" aria-hidden="true">
+                            <svg class="icon"><use href="/icons/sprite.svg#icon-sprout"></use></svg>
+                        </span>
+                        <h2>Quizás buscabas…</h2>
+                        <p>Estas son las secciones principales del sitio:</p>
+                        <ul class="check-list">
+                            <li><span class="check-icon" aria-hidden="true"><svg class="icon"><use href="/icons/sprite.svg#icon-arrow-right"></use></svg></span><a href="/index.html">Página de inicio</a></li>
+                            <li><span class="check-icon" aria-hidden="true"><svg class="icon"><use href="/icons/sprite.svg#icon-arrow-right"></use></svg></span><a href="/index.html#proyectos">Proyectos en curso</a></li>
+                            <li><span class="check-icon" aria-hidden="true"><svg class="icon"><use href="/icons/sprite.svg#icon-arrow-right"></use></svg></span><a href="/index.html#planes">Plan a futuro</a></li>
+                            <li><span class="check-icon" aria-hidden="true"><svg class="icon"><use href="/icons/sprite.svg#icon-arrow-right"></use></svg></span><a href="/quierocolaborar.html">Formulario de colaboración</a></li>
+                            <li><span class="check-icon" aria-hidden="true"><svg class="icon"><use href="/icons/sprite.svg#icon-arrow-right"></use></svg></span><a href="/acceso.html">Acceso para miembros</a></li>
+                        </ul>
+                    </article>
+                    <article class="about-card about-card-accent">
+                        <span class="icon-badge icon-badge-lg" aria-hidden="true">
+                            <svg class="icon"><use href="/icons/sprite.svg#icon-leaf"></use></svg>
+                        </span>
+                        <h2>Mientras tanto…</h2>
+                        <p>
+                            Un error 404 también puede ser una invitación: si llegaste acá desde un enlace
+                            que debería funcionar, avisanos desde el formulario de colaboración y lo corregimos.
+                        </p>
+                        <blockquote class="about-quote">«Lo que dejaremos en este mundo» no es solo un mensaje: es nuestro propósito.</blockquote>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-bottom">
+            <p>© <span id="year">2026</span> Mundo Verde · Contenido bajo licencia CC BY-NC 4.0</p>
+            <p>Proyecto final · Autor: <strong>Eric Gabriel Castillo</strong> · Comisión 6</p>
+        </div>
+    </footer>
+</body>
+</html>
