@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<!-- Página de acceso para miembros del equipo: inicio de sesión hacia el panel de gestión. -->
+<html lang="es" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Acceso para miembros | Mundo Verde</title>
+    <meta name="description" content="Acceso privado para el equipo de Mundo Verde: ingresá con tu usuario y contraseña para gestionar campañas y solicitudes de colaboración.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#12231b">
+    <meta property="og:title" content="Acceso para miembros | Mundo Verde">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <link rel="icon" type="image/png" href="multimedia/favicon.png">
+    <link rel="apple-touch-icon" href="multimedia/apple-touch-icon.png">
+    <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/manrope-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/acceso.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Mundo Verde — Inicio">
+                <img src="multimedia/logo-mundo-verde.webp" alt="" width="46" height="53" class="brand-logo">
+                <span class="brand-text">
+                    <span class="brand-name">Mundo Verde</span>
+                    <span class="brand-tagline">Organización ambiental</span>
+                </span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú de navegación">
+                <svg class="icon icon-open" aria-hidden="true"><use href="icons/sprite.svg#icon-menu"></use></svg>
+                <svg class="icon icon-close" aria-hidden="true"><use href="icons/sprite.svg#icon-x"></use></svg>
+            </button>
+
+            <nav class="primary-nav" id="primaryNav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li><a class="nav-link" href="index.html#nosotros">Nosotros</a></li>
+                    <li><a class="nav-link" href="index.html#proyectos">Proyectos</a></li>
+                    <li><a class="nav-link" href="index.html#planes">Plan a futuro</a></li>
+                    <li><a class="nav-link" href="index.html#galeria">Galería</a></li>
+                    <li><a class="nav-link" href="index.html#testimonios">Testimonios</a></li>
+                    <li>
+                        <a class="nav-link nav-link-access" href="acceso.html" aria-label="Acceso para miembros" aria-current="page">
+                            <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-lock"></use></svg>
+                            Acceso
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link nav-link-cta" href="quierocolaborar.html">
+                            <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-hand-heart"></use></svg>
+                            Quiero colaborar
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="page-hero" aria-labelledby="accesoTitle">
+            <div class="container page-hero-inner">
+                <nav class="breadcrumb" aria-label="Miga de pan">
+                    <a href="index.html">Inicio</a>
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-chevron-right"></use></svg>
+                    <span aria-current="page">Acceso para miembros</span>
+                </nav>
+                <p class="eyebrow">
+                    <span class="eyebrow-dot" aria-hidden="true"></span>
+                    Equipo de Mundo Verde
+                </p>
+                <h1 id="accesoTitle">Acceso para <em>miembros</em></h1>
+                <p class="page-hero-lead">
+                    Espacio exclusivo para el equipo de la organización. Ingresá con tu usuario y contraseña para
+                    gestionar las campañas y las solicitudes de colaboración.
+                </p>
+            </div>
+        </section>
+
+        <section class="section access-section" aria-label="Inicio de sesión">
+            <div class="container">
+                <div class="access-card" data-reveal>
+                    <aside class="access-aside">
+                        <div class="access-aside-top">
+                            <p class="eyebrow eyebrow-light">
+                                <span class="eyebrow-dot" aria-hidden="true"></span>
+                                Área del equipo
+                            </p>
+                            <p class="access-aside-quote">Lo que dejaremos en este mundo no es solo un mensaje: es nuestro propósito.</p>
+                        </div>
+                        <div class="access-aside-foot">
+                            <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-lock"></use></svg>
+                            <span>Acceso protegido · Solo equipo autorizado</span>
+                        </div>
+                    </aside>
+
+                    <div class="access-body">
+                        <span class="icon-badge icon-badge-lg" aria-hidden="true">
+                            <svg class="icon"><use href="icons/sprite.svg#icon-lock"></use></svg>
+                        </span>
+                        <h2>Iniciar sesión</h2>
+                        <p class="access-lead">
+                            Usá la cuenta asignada por la administración del sitio. La sesión queda protegida en este
+                            navegador y vence automáticamente.
+                        </p>
+
+                        <!-- Si ya hay una sesión activa, este aviso reemplaza al formulario. -->
+                        <div class="session-active" id="sessionActive" hidden>
+                            <p class="session-active-text">
+                                <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-circle-check"></use></svg>
+                                Sesión iniciada como <strong id="sessionUserName">…</strong>
+                            </p>
+                            <a class="btn btn-primary btn-block" href="admin.html">
+                                Ir al panel de gestión
+                                <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                            </a>
+                        </div>
+
+                        <noscript><p class="form-hint">Activá JavaScript para poder enviar este formulario.</p></noscript>
+                        <form id="loginForm" class="form-stack" method="post" novalidate>
+                            <div class="field">
+                                <label for="usuario">Usuario</label>
+                                <div class="input-icon">
+                                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-user"></use></svg>
+                                    <input type="text" id="usuario" name="username" autocomplete="username" maxlength="64" required placeholder="Tu usuario" aria-describedby="error-username">
+                                </div>
+                                <p class="field-error" id="error-username" data-error-for="username" hidden></p>
+                            </div>
+                            <div class="field">
+                                <label for="claveDeInicio">Contraseña</label>
+                                <div class="input-icon input-icon-action">
+                                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-lock"></use></svg>
+                                    <input type="password" id="claveDeInicio" name="password" autocomplete="current-password" maxlength="200" required placeholder="Tu contraseña" aria-describedby="error-password">
+                                    <button type="button" class="password-toggle" id="togglePassword" data-toggle-password="claveDeInicio" aria-label="Mostrar contraseña" aria-pressed="false">
+                                        <svg class="icon icon-eye" aria-hidden="true"><use href="icons/sprite.svg#icon-eye"></use></svg>
+                                        <svg class="icon icon-eye-off" aria-hidden="true"><use href="icons/sprite.svg#icon-eye-off"></use></svg>
+                                    </button>
+                                </div>
+                                <p class="field-error" id="error-password" data-error-for="password" hidden></p>
+                            </div>
+                            <div class="form-alert" id="errorAlIngresar" role="alert" tabindex="-1" hidden></div>
+                            <button type="submit" class="btn btn-primary btn-block btn-lg" id="loginSubmit" disabled>
+                                <span class="btn-label">Ingresar al panel</span>
+                                <svg class="icon btn-icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                            </button>
+                            <p class="form-hint form-hint-center">
+                                <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-shield-check"></use></svg>
+                                Acceso protegido. Si no recordás tu contraseña, pedile el restablecimiento al administrador del sitio.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand brand-footer" href="index.html" aria-label="Mundo Verde — Inicio">
+                    <img src="multimedia/logo-mundo-verde.webp" alt="" width="42" height="49" class="brand-logo">
+                    <span class="brand-text">
+                        <span class="brand-name">Mundo Verde</span>
+                        <span class="brand-tagline">Organización ambiental</span>
+                    </span>
+                </a>
+                <p>
+                    Organización sin fines de lucro que siembra hoy las acciones que darán fruto en las
+                    generaciones del mañana.
+                </p>
+                <p class="footer-location">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-map-pin"></use></svg>
+                    Hurlingham, Buenos Aires · Todo el AMBA
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Explorá</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#nosotros">Quiénes somos</a></li>
+                    <li><a href="index.html#proyectos">Proyectos en curso</a></li>
+                    <li><a href="index.html#planes">Plan a futuro</a></li>
+                    <li><a href="index.html#galeria">Galería</a></li>
+                    <li><a href="index.html#testimonios">Testimonios</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Sumate</h3>
+                <ul>
+                    <li><a href="quierocolaborar.html">Quiero colaborar</a></li>
+                    <li><a href="quierocolaborar.html#formulario">Donar</a></li>
+                    <li><a href="quierocolaborar.html#formulario">Ser voluntario/a</a></li>
+                    <li><a href="quierocolaborar.html#formulario">Difundir campañas</a></li>
+                    <li><a href="acceso.html">Acceso para miembros</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <ul class="footer-contact">
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-map-pin"></use></svg> Hurlingham, Buenos Aires</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-users"></use></svg> Atención en todo el AMBA</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-mail"></use></svg> Propuestas por el formulario de colaboración</li>
+                </ul>
+                <a class="btn btn-outline-light btn-sm" href="quierocolaborar.html">
+                    Hacer una propuesta
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                </a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span id="year">2026</span> Mundo Verde · Contenido bajo licencia CC BY-NC 4.0</p>
+            <p>Proyecto final · Autor: <strong>Eric Gabriel Castillo</strong> · Comisión 6</p>
+        </div>
+    </footer>
+</body>
+</html>
