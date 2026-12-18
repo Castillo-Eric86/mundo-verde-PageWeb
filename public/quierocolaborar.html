@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<!-- Formulario público de colaboración: donaciones, voluntariado y difusión. -->
+<html lang="es" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiero colaborar | Mundo Verde</title>
+    <meta name="description" content="Sumate a Mundo Verde: hacé una donación, participá como voluntario/a en nuestras jornadas o difundí las campañas ambientales en tu comunidad.">
+    <meta name="theme-color" content="#12231b">
+    <meta property="og:title" content="Quiero colaborar | Mundo Verde">
+    <meta property="og:description" content="Elegí cómo querés colaborar con Mundo Verde y contanos tu propuesta.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:image" content="multimedia/hero-mundo-verde-1920.webp">
+    <link rel="icon" type="image/png" href="multimedia/favicon.png">
+    <link rel="apple-touch-icon" href="multimedia/apple-touch-icon.png">
+    <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/manrope-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/colaborar.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Mundo Verde — Inicio">
+                <img src="multimedia/logo-mundo-verde.webp" alt="" width="46" height="53" class="brand-logo">
+                <span class="brand-text">
+                    <span class="brand-name">Mundo Verde</span>
+                    <span class="brand-tagline">Organización ambiental</span>
+                </span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú de navegación">
+                <svg class="icon icon-open" aria-hidden="true"><use href="icons/sprite.svg#icon-menu"></use></svg>
+                <svg class="icon icon-close" aria-hidden="true"><use href="icons/sprite.svg#icon-x"></use></svg>
+            </button>
+
+            <nav class="primary-nav" id="primaryNav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li><a class="nav-link" href="index.html#nosotros">Nosotros</a></li>
+                    <li><a class="nav-link" href="index.html#proyectos">Proyectos</a></li>
+                    <li><a class="nav-link" href="index.html#planes">Plan a futuro</a></li>
+                    <li><a class="nav-link" href="index.html#galeria">Galería</a></li>
+                    <li><a class="nav-link" href="index.html#testimonios">Testimonios</a></li>
+                    <li>
+                        <a class="nav-link nav-link-access" href="acceso.html" aria-label="Acceso para miembros">
+                            <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-lock"></use></svg>
+                            Acceso
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link nav-link-cta" href="quierocolaborar.html" aria-current="page">
+                            <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-hand-heart"></use></svg>
+                            Quiero colaborar
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="page-hero" aria-labelledby="colabTitle">
+            <div class="container page-hero-inner">
+                <nav class="breadcrumb" aria-label="Miga de pan">
+                    <a href="index.html">Inicio</a>
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-chevron-right"></use></svg>
+                    <span aria-current="page">Quiero colaborar</span>
+                </nav>
+                <p class="eyebrow">
+                    <span class="eyebrow-dot" aria-hidden="true"></span>
+                    Sumate a Mundo Verde
+                </p>
+                <h1 id="colabTitle">Tu ayuda hace crecer el <em>Mundo Verde</em></h1>
+                <p class="page-hero-lead">
+                    Doná, sumate como voluntario/a o difundí nuestras campañas. Completá el formulario en menos de
+                    dos minutos y nos ponemos en contacto para coordinar.
+                </p>
+                <ul class="hero-points" aria-label="Formas de colaborar">
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-heart-handshake"></use></svg> Donaciones</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-users"></use></svg> Voluntariado</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-megaphone"></use></svg> Difusión</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section section-colab" aria-label="Formulario de colaboración">
+            <div class="container colab-layout">
+                <aside class="colab-aside" aria-label="Información sobre cómo colaborar">
+                    <article class="info-card" data-reveal>
+                        <h2>Tres formas de sumarte</h2>
+                        <ul class="ways-list">
+                            <li>
+                                <span class="icon-badge" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-heart-handshake"></use></svg></span>
+                                <div>
+                                    <h3>Con una donación</h3>
+                                    <p>Aportes por única vez o mensuales para sostener las jornadas, los materiales y los talleres.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="icon-badge" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-users"></use></svg></span>
+                                <div>
+                                    <h3>Con trabajo voluntario</h3>
+                                    <p>Sumate a educación, salud, logística o comunicación según tu disponibilidad y experiencia.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="icon-badge" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-megaphone"></use></svg></span>
+                                <div>
+                                    <h3>Con difusión</h3>
+                                    <p>Compartí las campañas en tus redes, tu escuela, tu trabajo o tu grupo de vecinos.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="info-card info-card-steps" data-reveal>
+                        <h2>¿Qué pasa después?</h2>
+                        <ol class="steps-list">
+                            <li>
+                                <span class="step-number" aria-hidden="true">1</span>
+                                <div><strong>Completás el formulario</strong><p>Elegís cómo querés colaborar y nos contás tus datos.</p></div>
+                            </li>
+                            <li>
+                                <span class="step-number" aria-hidden="true">2</span>
+                                <div><strong>Recibimos tu propuesta</strong><p>Queda registrada en nuestro panel de gestión con un código de referencia.</p></div>
+                            </li>
+                            <li>
+                                <span class="step-number" aria-hidden="true">3</span>
+                                <div><strong>Coordinamos con vos</strong><p>Nos comunicamos por correo electrónico para avanzar con tu colaboración.</p></div>
+                            </li>
+                        </ol>
+                    </article>
+
+                    <p class="info-note" data-reveal>
+                        <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-info"></use></svg>
+                        <span>Esta página no procesa pagos automáticamente: si elegís donar, coordinamos el medio de pago por correo electrónico. Tus datos se usan únicamente para gestionar tu propuesta.</span>
+                    </p>
+                </aside>
+
+                <div class="form-card" id="formulario" data-reveal>
+                    <div id="formPanel">
+                        <div class="form-card-head">
+                            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Formulario</p>
+                            <h2>Contanos cómo querés colaborar</h2>
+                            <p>Los campos marcados con <span class="required-mark" aria-hidden="true">*</span> son obligatorios.</p>
+                        </div>
+
+                        <noscript><p class="form-hint">Activá JavaScript para poder enviar este formulario.</p></noscript>
+                        <form id="colaborarForm" class="form-stack" method="post" novalidate>
+                            <div class="form-row">
+                                <div class="field">
+                                    <label for="nombre">Nombre completo <span class="required-mark" aria-hidden="true">*</span></label>
+                                    <input type="text" id="nombre" name="name" autocomplete="name" maxlength="80" required placeholder="Ej.: Ana García" aria-describedby="error-name">
+                                    <p class="field-error" id="error-name" data-error-for="name" hidden></p>
+                                </div>
+                                <div class="field">
+                                    <label for="email">Correo electrónico <span class="required-mark" aria-hidden="true">*</span></label>
+                                    <input type="email" id="email" name="email" autocomplete="email" inputmode="email" maxlength="120" required placeholder="nombre@correo.com" aria-describedby="error-email">
+                                    <p class="field-error" id="error-email" data-error-for="email" hidden></p>
+                                </div>
+                            </div>
+
+                            <fieldset class="field choice-fieldset" aria-describedby="error-type">
+                                <legend>¿Cómo deseás colaborar? <span class="required-mark" aria-hidden="true">*</span></legend>
+                                <div class="choice-grid">
+                                    <label class="choice">
+                                        <input class="choice-input" type="radio" name="type" value="dinero" required>
+                                        <span class="choice-card">
+                                            <span class="choice-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-heart-handshake"></use></svg></span>
+                                            <span class="choice-title">Con dinero</span>
+                                            <span class="choice-desc">Donación única o mensual</span>
+                                        </span>
+                                    </label>
+                                    <label class="choice">
+                                        <input class="choice-input" type="radio" name="type" value="trabajo" required>
+                                        <span class="choice-card">
+                                            <span class="choice-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-users"></use></svg></span>
+                                            <span class="choice-title">Con trabajo</span>
+                                            <span class="choice-desc">Voluntariado según tu tiempo</span>
+                                        </span>
+                                    </label>
+                                    <label class="choice">
+                                        <input class="choice-input" type="radio" name="type" value="difusion" required>
+                                        <span class="choice-card">
+                                            <span class="choice-icon" aria-hidden="true"><svg class="icon"><use href="icons/sprite.svg#icon-megaphone"></use></svg></span>
+                                            <span class="choice-title">Con difusión</span>
+                                            <span class="choice-desc">Redes, escuela o comunidad</span>
+                                        </span>
+                                    </label>
+                                </div>
+                                <p class="field-error" id="error-type" data-error-for="type" hidden></p>
+                            </fieldset>
+
+                            <div id="dineroSection" class="conditional-section" hidden>
+                                <h3 class="conditional-title">
+                                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-heart-handshake"></use></svg>
+                                    Datos de tu donación
+                                </h3>
+                                <div class="form-row">
+                                    <div class="field">
+                                        <label for="monto">Monto a donar <span class="required-mark" aria-hidden="true">*</span></label>
+                                        <select id="monto" name="amount" aria-describedby="error-amount">
+                                            <option value="">-- Seleccioná una opción --</option>
+                                            <option value="5000">$5.000</option>
+                                            <option value="10000">$10.000</option>
+                                            <option value="20000">$20.000</option>
+                                            <option value="otro">Otro monto</option>
+                                        </select>
+                                        <p class="field-error" id="error-amount" data-error-for="amount" hidden></p>
+                                    </div>
+                                    <div class="field">
+                                        <label for="frecuencia">Frecuencia <span class="required-mark" aria-hidden="true">*</span></label>
+                                        <select id="frecuencia" name="frequency" aria-describedby="error-frequency">
+                                            <option value="">-- Seleccioná una opción --</option>
+                                            <option value="unica">Por única vez</option>
+                                            <option value="mensual">Mensual</option>
+                                        </select>
+                                        <p class="field-error" id="error-frequency" data-error-for="frequency" hidden></p>
+                                    </div>
+                                </div>
+                                <div class="field" id="otroMontoField" hidden>
+                                    <label for="montoPersonalizado">Monto personalizado (en pesos) <span class="required-mark" aria-hidden="true">*</span></label>
+                                    <div class="input-prefix">
+                                        <span aria-hidden="true">$</span>
+                                        <input type="number" id="montoPersonalizado" name="customAmount" min="100" max="10000000" step="100" inputmode="numeric" placeholder="Ej.: 15000" aria-describedby="error-customAmount">
+                                    </div>
+                                    <p class="field-hint">Ingresá un monto entre $100 y $10.000.000.</p>
+                                    <p class="field-error" id="error-customAmount" data-error-for="customAmount" hidden></p>
+                                </div>
+                                <p class="conditional-note">
+                                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-info"></use></svg>
+                                    No se realiza ningún cobro desde esta página. Coordinamos el medio de pago por correo.
+                                </p>
+                            </div>
+
+                            <div id="trabajoSection" class="conditional-section" hidden>
+                                <h3 class="conditional-title">
+                                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-users"></use></svg>
+                                    Datos de tu voluntariado
+                                </h3>
+                                <div class="form-row">
+                                    <div class="field">
+                                        <label for="area">Área en la que podés colaborar <span class="required-mark" aria-hidden="true">*</span></label>
+                                        <select id="area" name="area" aria-describedby="error-area">
+                                            <option value="">-- Seleccioná un área --</option>
+                                            <option value="educacion">Educación</option>
+                                            <option value="salud">Salud</option>
+                                            <option value="logistica">Logística</option>
+                                            <option value="comunicacion">Comunicación</option>
+                                        </select>
+                                        <p class="field-error" id="error-area" data-error-for="area" hidden></p>
+                                    </div>
+                                    <div class="field">
+                                        <label for="horas">Disponibilidad semanal (horas) <span class="required-mark" aria-hidden="true">*</span></label>
+                                        <input type="number" id="horas" name="hoursPerWeek" min="1" max="40" step="1" inputmode="numeric" placeholder="Ej.: 6" aria-describedby="error-hoursPerWeek">
+                                        <p class="field-error" id="error-hoursPerWeek" data-error-for="hoursPerWeek" hidden></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="difusionSection" class="conditional-section" hidden>
+                                <h3 class="conditional-title">
+                                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-megaphone"></use></svg>
+                                    Datos para la difusión
+                                </h3>
+                                <div class="field">
+                                    <div class="label-row">
+                                        <label for="canal">¿Dónde podés difundir nuestras campañas? <span class="required-mark" aria-hidden="true">*</span></label>
+                                        <span class="char-count"><span id="canalCount">0</span>/500</span>
+                                    </div>
+                                    <textarea id="canal" name="channel" rows="4" maxlength="500" placeholder="Ej.: Instagram, grupo de WhatsApp del barrio, cartelera de mi escuela..." aria-describedby="error-channel"></textarea>
+                                    <p class="field-error" id="error-channel" data-error-for="channel" hidden></p>
+                                </div>
+                            </div>
+
+                            <!-- Campo trampa para bots: las personas no lo ven ni lo completan -->
+                            <div class="hp-field" aria-hidden="true">
+                                <label for="website">No completar este campo</label>
+                                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                            </div>
+
+                            <div class="form-alert" id="formError" role="alert" hidden></div>
+
+                            <div class="form-actions form-actions-between">
+                                <button type="submit" class="btn btn-primary btn-lg" id="submitBtn" disabled>
+                                    <span class="btn-label">Enviar colaboración</span>
+                                    <svg class="icon btn-icon" aria-hidden="true"><use href="icons/sprite.svg#icon-send"></use></svg>
+                                </button>
+                                <p class="form-hint">
+                                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-shield-check"></use></svg>
+                                    Tus datos viajan de forma segura y solo se usan para gestionar tu propuesta.
+                                </p>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Panel de éxito: se muestra tras enviar el formulario y reemplaza al formulario -->
+                    <div class="success-panel" id="successPanel" hidden>
+                        <span class="success-icon" aria-hidden="true">
+                            <svg class="icon"><use href="icons/sprite.svg#icon-circle-check"></use></svg>
+                        </span>
+                        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Propuesta recibida</p>
+                        <h2 id="successTitle" tabindex="-1">¡Gracias por sumarte!</h2>
+                        <p class="success-lead">
+                            Tu propuesta de colaboración quedó registrada. Guardá tu código de referencia:
+                        </p>
+                        <p class="success-reference" id="successReference">MV-000000</p>
+                        <p class="success-summary" id="successSummary"></p>
+                        <p class="success-next">
+                            Nos vamos a comunicar por correo electrónico para coordinar los próximos pasos.
+                        </p>
+                        <div class="success-actions">
+                            <button type="button" class="btn btn-primary" id="resetFormBtn">
+                                <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-plus"></use></svg>
+                                Enviar otra propuesta
+                            </button>
+                            <a class="btn btn-secondary" href="index.html">Volver al inicio</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand brand-footer" href="index.html" aria-label="Mundo Verde — Inicio">
+                    <img src="multimedia/logo-mundo-verde.webp" alt="" width="42" height="49" class="brand-logo">
+                    <span class="brand-text">
+                        <span class="brand-name">Mundo Verde</span>
+                        <span class="brand-tagline">Organización ambiental</span>
+                    </span>
+                </a>
+                <p>
+                    Organización sin fines de lucro que siembra hoy las acciones que darán fruto en las
+                    generaciones del mañana.
+                </p>
+                <p class="footer-location">
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-map-pin"></use></svg>
+                    Hurlingham, Buenos Aires · Todo el AMBA
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Explorá</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#nosotros">Quiénes somos</a></li>
+                    <li><a href="index.html#proyectos">Proyectos en curso</a></li>
+                    <li><a href="index.html#planes">Plan a futuro</a></li>
+                    <li><a href="index.html#galeria">Galería</a></li>
+                    <li><a href="index.html#testimonios">Testimonios</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Sumate</h3>
+                <ul>
+                    <li><a href="quierocolaborar.html">Quiero colaborar</a></li>
+                    <li><a href="#formulario">Donar</a></li>
+                    <li><a href="#formulario">Ser voluntario/a</a></li>
+                    <li><a href="#formulario">Difundir campañas</a></li>
+                    <li><a href="acceso.html">Acceso para miembros</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <ul class="footer-contact">
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-map-pin"></use></svg> Hurlingham, Buenos Aires</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-users"></use></svg> Atención en todo el AMBA</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-mail"></use></svg> Propuestas por el formulario de colaboración</li>
+                </ul>
+                <a class="btn btn-outline-light btn-sm" href="#formulario">
+                    Completar formulario
+                    <svg class="icon" aria-hidden="true"><use href="icons/sprite.svg#icon-arrow-right"></use></svg>
+                </a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span id="year">2026</span> Mundo Verde · Contenido bajo licencia CC BY-NC 4.0</p>
+            <p>Proyecto final · Autor: <strong>Eric Gabriel Castillo</strong> · Comisión 6</p>
+        </div>
+    </footer>
+</body>
+</html>
