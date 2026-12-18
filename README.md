@@ -27,7 +27,6 @@ Si ya tenés el sitio publicado, entrá desde la dirección que te compartió el
 
 Abrí [localhost:3000](http://localhost:3000) en el navegador. En la primera ejecución se crea una cuenta con el usuario `admin`. La contraseña generada aparece una sola vez en la terminal. Guardala en un gestor de contraseñas y usá **Acceso** para entrar al panel. Si el equipo ya configuró una cuenta, usá las credenciales que te entregó.
 
-Si vas a publicar el sitio, pedile a la persona responsable de la instalación que configure HTTPS y copias periódicas de los datos.
 
 ## Créditos y licencia
 
