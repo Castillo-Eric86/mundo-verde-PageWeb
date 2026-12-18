@@ -1,0 +1,80 @@
+# Mundo Verde · Archivos que no se publican en Git
+
+# Dependencias y artefactos de Node.js (el proyecto no usa dependencias externas)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.cache/
+coverage/
+.nyc_output/
+tmp/
+*.tsbuildinfo
+.eslintcache
+
+# Configuración local y secretos: nunca subir contraseñas, tokens ni claves
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+.npmrc
+.netrc
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Base de datos local y copias (usuarios, campañas y solicitudes de colaboración)
+/data/
+/backups/
+db.json
+db.json.lock
+*.db.json
+*.db.json.lock
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.tmp
+*.bak
+*.orig
+
+# Registros
+*.log
+/logs/
+
+# Archivos del sistema operativo, editores e historial local
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+desktop.ini
+.vscode/
+.idea/
+.history/
+*.swp
+*.swo
+*~
+.fuse_hidden*
+.Trash-*
+
+# Perfiles y cookies de pruebas locales con navegador
+.firefox/
+.playwright/
