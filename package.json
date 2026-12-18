@@ -1,0 +1,17 @@
+{
+  "name": "mundo-verde-web",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Sitio web de Mundo Verde, organización ambiental sin fines de lucro: diseño renovado, panel de gestión y seguridad reforzada.",
+  "license": "CC-BY-NC-4.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "reset-password": "node scripts/reset-password.js"
+  }
+}
