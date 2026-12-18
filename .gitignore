@@ -78,3 +78,6 @@ desktop.ini
 # Perfiles y cookies de pruebas locales con navegador
 .firefox/
 .playwright/
+
+# Notas de mantenimiento de uso personal
+/recomendacion.md
